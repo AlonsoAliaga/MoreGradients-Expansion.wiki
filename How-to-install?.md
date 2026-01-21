@@ -1,4 +1,3 @@
-# How to install?
 This is a [PlaceholderAPI](https://links.alonsoaliaga.com/PlaceholderAPI) expansion to allow owners/configurator customize texts a bit more.
 
 # Installation
