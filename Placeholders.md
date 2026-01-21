@@ -34,6 +34,31 @@ This is the same that the first one, but returns color codes **WITHOUT** being p
 **Example:** `%moregradients_iridium_stripped_no_parsed_<RAINBOW1>I am {player_name}</RAINBOW>%`<br>
 **Output:** `&#ff0000I&#ff5a00 &#ffb400a&#f0ff00m&#96ff00 &#3cff00A&#00ff1el&#00ff78o&#00ffd2n&#00d2ffs&#0078ffo&#001effA&#3c00ffl&#9600ffi&#f000ffa&#ff00b4g&#ff005aa`
 
+# Adventure ⚔️
+## %moregradients_adventure_to_legacy_YOUR MESSAGE%
+> [!WARNING]
+> **PaperMC or [AlonsoLib](https://alonsoaliaga.com/AlonsoLib) is required for this to work.**
+
+> [!NOTE]
+> **This placeholder is only for dynamic text.**
+
+This placeholder converts from adventure format to legacy (parsed) text.
+
+**Example:** `%moregradients_adventure_to_legacy_<red><bold>This is a message!</bold></red>%`<br>
+**Output:** `§c§lThis is a message!`
+
+## %moregradients_adventure_to_legacy_no_parsed_YOUR MESSAGE%
+> [!WARNING]
+> **PaperMC or [AlonsoLib](https://alonsoaliaga.com/AlonsoLib) is required for this to work.**
+
+> [!NOTE]
+> **This placeholder is only for dynamic text.**
+
+This placeholder converts from adventure format to legacy (no parsed) text.
+
+**Example:** `%moregradients_adventure_to_legacy_<red><bold>This is a message!</bold></red>%`<br>
+**Output:** `&c&lThis is a message!`
+
 # Custom colors 🎨
 ## %moregradients_custom_&lt;colors&gt;_YOUR MESSAGE%
 > [!NOTE]
