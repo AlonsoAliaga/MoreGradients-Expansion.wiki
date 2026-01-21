@@ -1,5 +1,5 @@
 The following placeholders are available:
-# Iridium formats
+# Iridium formats ✏️
 ## %moregradients_iridium_YOUR MESSAGE%
 > [!NOTE]
 > **RECOMMENDED TO USE THIS ONE OVER THE OTHERS OF IRIDIUM SECTION.**
@@ -34,67 +34,82 @@ This is the same that the first one, but returns color codes **WITHOUT** being p
 **Example:** `%moregradients_iridium_stripped_no_parsed_<RAINBOW1>I am {player_name}</RAINBOW>%`<br>
 **Output:** `&#ff0000I&#ff5a00 &#ffb400a&#f0ff00m&#96ff00 &#3cff00A&#00ff1el&#00ff78o&#00ffd2n&#00d2ffs&#0078ffo&#001effA&#3c00ffl&#9600ffi&#f000ffa&#ff00b4g&#ff005aa`
 
-## Custom colors
-> ### %moregradients_custom_&lt;colors&gt;_YOUR MESSAGE%
-> <span style="font-weight:bold;color: rgb(255,100,100)">RECOMMENDED TO USE THIS ONE OVER THE OTHERS OF CUSTOM SECTION.</span><br>
-> Allows you to create text with gradients with more than 2 colors!<br>
-> Supports PlaceholderAPI but requires `{ }` instead of `% %`.<br>
-> Returns a string **WITH** parsed color codes which was stripped after placeholders were parsed. (Removes all formatting before applying colors)<br>
-> <span style="font-weight:bold;color: rgb(100,150,255)">For &lt;colors&gt; you can use colors in hex like `#833ab4-#fd1d1d-#fcb045`, default identifiers like `rainbow` or create your own formats with custom identifiers in `/plugins/PlaceholderAPI/config.yml` in **moregradients** format section.</span>
->
-> **Example:** %moregradients_custom_#833ab4-#fd1d1d-#fcb045_Hello my name is {player_name}%<br>
-> **Output:**&nbsp;<img style="position: absolute;padding-bottom: 50px;" src="https://i.gyazo.com/474860089e8653561e8a1c643835f307.png">
->
-> **Example:** %moregradients_custom_instagram_Hello my name is {player_name}%<br>
-> **Output:**&nbsp;<img style="position: absolute;padding-bottom: 50px;" src="https://i.gyazo.com/474860089e8653561e8a1c643835f307.png">
+# Custom colors 🎨
+## %moregradients_custom_&lt;colors&gt;_YOUR MESSAGE%
+> [!NOTE]
+> **RECOMMENDED TO USE THIS ONE OVER THE OTHERS OF CUSTOM SECTION.**
 
-> ### %moregradients_custom_no_parsed_&lt;colors&gt;_YOUR MESSAGE%
-> :warning: **This is meant to be used by other plugin. Do not use it if you don't know how to.**\
-> This is the same that `custom` one, but returns color codes without being parsed.
->
-> **Example:** %moregradients_custom_no_parsed_#833ab4-#fd1d1d-#fcb045_I am {player_name}%<br>
-> **Output:** `&#833ab4I&#9236a1 &#a2338ea&#b12f7bm&#c02c69 &#cf2856A&#df2443l&#ee2130o&#fd1d1dn&#fd2f22s&#fd4227o&#fd542cA&#fd6731l&#fc7936i&#fc8b3ba&#fc9e40g&#fcb045a`
->
-> **Example:** %moregradients_custom_no_parsed_instagram_I am {player_name}%<br>
-> **Output:** `&#833ab4I&#9236a1 &#a2338ea&#b12f7bm&#c02c69 &#cf2856A&#df2443l&#ee2130o&#fd1d1dn&#fd2f22s&#fd4227o&#fd542cA&#fd6731l&#fc7936i&#fc8b3ba&#fc9e40g&#fcb045a`
+Allows you to create text with gradients with more than 2 colors!<br>
+Supports PlaceholderAPI but requires `{ }` instead of `% %`.<br>
+Returns a string **WITH** parsed color codes which was stripped after placeholders were parsed. (Removes all formatting before applying colors)<br>
 
-> ### %moregradients_custom_raw_&lt;colors&gt;_YOUR MESSAGE%
-> This is the same that `custom` one, but doesn't remove formatting before setting placeholders or applying colors.\
-> **Example:** %moregradients_custom_raw_#833ab4-#fd1d1d-#fcb045_Hello my name is {player_name}%<br>
-> **Output:**&nbsp;<img style="position: absolute;padding-bottom: 50px;" src="https://i.gyazo.com/474860089e8653561e8a1c643835f307.png">
->
-> **Example:** %moregradients_custom_raw_instagram_Hello my name is {player_name}%<br>
-> **Output:**&nbsp;<img style="position: absolute;padding-bottom: 50px;" src="https://i.gyazo.com/474860089e8653561e8a1c643835f307.png">
+<span style="font-weight:bold;color: rgb(100,150,255)">For &lt;colors&gt; you can use colors in hex like `#833ab4-#fd1d1d-#fcb045`, default identifiers like `rainbow` or create your own formats with custom identifiers in `/plugins/PlaceholderAPI/config.yml` in **moregradients** format section.</span>
 
-> ### %moregradients_custom_raw_no_parsed_&lt;colors&gt;_YOUR MESSAGE%
-> :warning: **This is meant to be used by other plugin. Do not use it if you don't know how to.**\
-> This is the same that `custom` one, but deson't remove formatting before setting placeholders or applying colors; after that returns color codes without being parsed.\
-> **Example:** %moregradients_custom_raw_no_parsed_#833ab4-#fd1d1d-#fcb045_Hello my name is {player_name}%<br>
-> **Output:** `&#833ab4I&#9236a1 &#a2338ea&#b12f7bm&#c02c69 &#cf2856A&#df2443l&#ee2130o&#fd1d1dn&#fd2f22s&#fd4227o&#fd542cA&#fd6731l&#fc7936i&#fc8b3ba&#fc9e40g&#fcb045a`
->
-> **Example:** %moregradients_custom_raw_no_parsed_instagram_I am {player_name}%<br>
-> **Output:** `&#833ab4I&#9236a1 &#a2338ea&#b12f7bm&#c02c69 &#cf2856A&#df2443l&#ee2130o&#fd1d1dn&#fd2f22s&#fd4227o&#fd542cA&#fd6731l&#fc7936i&#fc8b3ba&#fc9e40g&#fcb045a`
+**Example:** %moregradients_custom_#833ab4-#fd1d1d-#fcb045_Hello my name is {player_name}%<br>
+**Output:**&nbsp;<img style="position: absolute;padding-bottom: 50px;" src="https://i.gyazo.com/474860089e8653561e8a1c643835f307.png">
 
-## Utils
-> ### %moregradients_colorize_YOUR MESSAGE% (🔰 Since 0.2-BETA)
-> :warning: **This was made in case your placeholder doesn't return colors parsed.**\
-> Returned value is ready to be used wherever you want.\
-> **Example:** %moregradients_colorize_&eI am &6&l{player_name}%<br>
-> **Output:** `§eI am §6§lAlonsoAliaga`
+**Example:** %moregradients_custom_instagram_Hello my name is {player_name}%<br>
+**Output:**&nbsp;<img style="position: absolute;padding-bottom: 50px;" src="https://i.gyazo.com/474860089e8653561e8a1c643835f307.png">
 
-> ### %moregradients_removeformatting_YOUR MESSAGE% (🔰 Since 0.3-BETA)
-> :warning: **This was made in case your want to remove all parsed format.**\
-> Returned value is ready to be used wherever you want. Supports HEX colors.\
-> **Example:** %moregradients_removeformatting_§eWelcome {vault_prefix} &6{player_name}&e!%<br>
-> Instead of returning something like: `§eWelcome §b[MVP§c+§b] §6AlonsoAliaga§e!`<br>
-> **Output will be:** `Welcome [MVP+] AlonsoAliaga!`
+## %moregradients_custom_no_parsed_&lt;colors&gt;_YOUR MESSAGE%
+> [!WARNING]
+> **This is meant to be used by other plugin. Do not use it if you don't know how to.**
 
-> ### %moregradients_revertformatting_YOUR MESSAGE% (🔰 Since 0.3-BETA)
-> :warning: **This was made in case your want to revert all parsed format.**\
-> Returned value is ready to be used wherever you want. Supports HEX colors.\
-> **Example:** %moregradients_revertformatting_&eWelcome {vault_prefix} &6{player_name}&e!%<br>
-> Instead of returning something like: `§eWelcome §b[MVP§c+§b] §6AlonsoAliaga§e!`<br>
-> **Output will be:** `&eWelcome &b[MVP&c+&b] &6AlonsoAliaga&e!`
+This is the same that `custom` one, but returns color codes without being parsed.
+
+**Example:** %moregradients_custom_no_parsed_#833ab4-#fd1d1d-#fcb045_I am {player_name}%<br>
+**Output:** `&#833ab4I&#9236a1 &#a2338ea&#b12f7bm&#c02c69 &#cf2856A&#df2443l&#ee2130o&#fd1d1dn&#fd2f22s&#fd4227o&#fd542cA&#fd6731l&#fc7936i&#fc8b3ba&#fc9e40g&#fcb045a`
+
+**Example:** %moregradients_custom_no_parsed_instagram_I am {player_name}%<br>
+**Output:** `&#833ab4I&#9236a1 &#a2338ea&#b12f7bm&#c02c69 &#cf2856A&#df2443l&#ee2130o&#fd1d1dn&#fd2f22s&#fd4227o&#fd542cA&#fd6731l&#fc7936i&#fc8b3ba&#fc9e40g&#fcb045a`
+
+## %moregradients_custom_raw_&lt;colors&gt;_YOUR MESSAGE%
+This is the same that `custom` one, but doesn't remove formatting before setting placeholders or applying colors.
+
+**Example:** %moregradients_custom_raw_#833ab4-#fd1d1d-#fcb045_Hello my name is {player_name}%<br>
+**Output:**&nbsp;<img style="position: absolute;padding-bottom: 50px;" src="https://i.gyazo.com/474860089e8653561e8a1c643835f307.png">
+
+**Example:** %moregradients_custom_raw_instagram_Hello my name is {player_name}%<br>
+**Output:**&nbsp;<img style="position: absolute;padding-bottom: 50px;" src="https://i.gyazo.com/474860089e8653561e8a1c643835f307.png">
+
+## %moregradients_custom_raw_no_parsed_&lt;colors&gt;_YOUR MESSAGE%
+> [!WARNING]
+> **This is meant to be used by other plugin. Do not use it if you don't know how to.**
+
+This is the same that `custom` one, but deson't remove formatting before setting placeholders or applying colors; after that returns color codes without being parsed.
+
+**Example:** %moregradients_custom_raw_no_parsed_#833ab4-#fd1d1d-#fcb045_Hello my name is {player_name}%<br>
+**Output:** `&#833ab4I&#9236a1 &#a2338ea&#b12f7bm&#c02c69 &#cf2856A&#df2443l&#ee2130o&#fd1d1dn&#fd2f22s&#fd4227o&#fd542cA&#fd6731l&#fc7936i&#fc8b3ba&#fc9e40g&#fcb045a`
+
+**Example:** %moregradients_custom_raw_no_parsed_instagram_I am {player_name}%<br>
+**Output:** `&#833ab4I&#9236a1 &#a2338ea&#b12f7bm&#c02c69 &#cf2856A&#df2443l&#ee2130o&#fd1d1dn&#fd2f22s&#fd4227o&#fd542cA&#fd6731l&#fc7936i&#fc8b3ba&#fc9e40g&#fcb045a`
+
+# Utils ⚙️
+## %moregradients_colorize_YOUR MESSAGE% (🔰 Since 0.2-BETA)
+> [!IMPORTANT]
+> **This was made in case your placeholder doesn't return colors parsed.**
+
+Returned value is ready to be used wherever you want.\
+**Example:** `%moregradients_colorize_&eI am &6&l{player_name}%`<br>
+**Output:** `§eI am §6§lAlonsoAliaga`
+
+## %moregradients_removeformatting_YOUR MESSAGE% (🔰 Since 0.3-BETA)
+> [!IMPORTANT]  
+> **This was made in case your want to remove all parsed format.**
+
+Returned value is ready to be used wherever you want. Supports HEX colors.\
+**Example:** `%moregradients_removeformatting_§eWelcome {vault_prefix} &6{player_name}&e!`%<br>
+Instead of returning something like: `§eWelcome §b[MVP§c+§b] §6AlonsoAliaga§e!`<br>
+**Output will be:** `Welcome [MVP+] AlonsoAliaga!`
+
+## %moregradients_revertformatting_YOUR MESSAGE% (🔰 Since 0.3-BETA)
+> [!IMPORTANT]
+> **This was made in case your want to revert all parsed format.**
+
+Returned value is ready to be used wherever you want. Supports HEX colors.\
+**Example:** `%moregradients_revertformatting_&eWelcome {vault_prefix} &6{player_name}&e!%`<br>
+Instead of returning something like: `§eWelcome §b[MVP§c+§b] §6AlonsoAliaga§e!`<br>
+**Output will be:** `&eWelcome &b[MVP&c+&b] &6AlonsoAliaga&e!`
 
 # Want more cool and useful expansions?
 <p align="center">
